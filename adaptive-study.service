@@ -1,0 +1,50 @@
+# Systemd Service Template for Adaptive Study System
+# Copy this file to /etc/systemd/system/adaptive-study.service
+# Then customize the values below
+
+[Unit]
+Description=Adaptive Study and Class Notification System
+After=network.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=YOUR_USERNAME
+Group=YOUR_USERNAME
+WorkingDirectory=/path/to/adaptive_study_system
+
+# Environment variables
+Environment="TELEGRAM_BOT_TOKEN=your_bot_token_here"
+Environment="TELEGRAM_CHAT_ID=your_chat_id_here"
+
+# Execution
+ExecStart=/usr/bin/python3 main.py
+
+# Restart policy
+Restart=always
+RestartSec=10
+
+# Resource limits (optional)
+# MemoryLimit=512M
+# CPUQuota=50%
+
+# Logging
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=adaptive-study
+
+[Install]
+WantedBy=multi-user.target
+
+# Installation instructions:
+# 1. Copy this file to /etc/systemd/system/adaptive-study.service
+# 2. Edit the file and replace:
+#    - YOUR_USERNAME with your actual username
+#    - /path/to/adaptive_study_system with actual path
+#    - your_bot_token_here with your Telegram bot token
+#    - your_chat_id_here with your Telegram chat ID
+# 3. Reload systemd: sudo systemctl daemon-reload
+# 4. Enable service: sudo systemctl enable adaptive-study.service
+# 5. Start service: sudo systemctl start adaptive-study.service
+# 6. Check status: sudo systemctl status adaptive-study.service
+# 7. View logs: sudo journalctl -u adaptive-study.service -f

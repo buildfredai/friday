@@ -1,0 +1,111 @@
+{
+  "classes": [
+    {
+      "day": "monday",
+      "subject": "Engineering Chemistry",
+      "start_time": "10:00",
+      "end_time": "10:50"
+    },
+    {
+      "day": "monday",
+      "subject": "Communicative English",
+      "start_time": "10:50",
+      "end_time": "11:40"
+    },
+    {
+      "day": "monday",
+      "subject": "Python Programming Lab (G1)",
+      "start_time": "14:50",
+      "end_time": "16:30"
+    },
+
+    {
+      "day": "tuesday",
+      "subject": "Engineering Mathematics II",
+      "start_time": "10:00",
+      "end_time": "10:50"
+    },
+    {
+      "day": "tuesday",
+      "subject": "Introduction to Web Design",
+      "start_time": "10:50",
+      "end_time": "11:40"
+    },
+    {
+      "day": "tuesday",
+      "subject": "Engineering Chemistry",
+      "start_time": "11:40",
+      "end_time": "12:30"
+    },
+    {
+      "day": "tuesday",
+      "subject": "Python Programming Lab (G1)",
+      "start_time": "14:50",
+      "end_time": "16:30"
+    },
+
+    {
+      "day": "wednesday",
+      "subject": "Python Programming",
+      "start_time": "10:00",
+      "end_time": "11:40"
+    },
+    {
+      "day": "wednesday",
+      "subject": "Engineering Chemistry Lab (G1)",
+      "start_time": "11:40",
+      "end_time": "12:30"
+    },
+    {
+      "day": "wednesday",
+      "subject": "Communicative English Lab (G1)",
+      "start_time": "14:50",
+      "end_time": "16:30"
+    },
+
+    {
+      "day": "thursday",
+      "subject": "Engineering Mathematics II",
+      "start_time": "10:00",
+      "end_time": "10:50"
+    },
+    {
+      "day": "thursday",
+      "subject": "Introduction to Web Design Lab (G1)",
+      "start_time": "10:50",
+      "end_time": "12:30"
+    },
+    {
+      "day": "thursday",
+      "subject": "Communicative English Lab (G1)",
+      "start_time": "14:50",
+      "end_time": "16:30"
+    },
+
+    {
+      "day": "friday",
+      "subject": "Communicative English",
+      "start_time": "10:00",
+      "end_time": "10:50"
+    },
+    {
+      "day": "friday",
+      "subject": "Introduction to Web Design Lab (G1)",
+      "start_time": "10:50",
+      "end_time": "12:30"
+    },
+
+    {
+      "day": "saturday",
+      "subject": "Introduction to Web Design",
+      "start_time": "10:00",
+      "end_time": "10:50"
+    },
+    {
+      "day": "saturday",
+      "subject": "Engineering Chemistry Lab (G1)",
+      "start_time": "10:50",
+      "end_time": "12:30"
+    }
+  ]
+}
