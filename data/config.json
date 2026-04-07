@@ -1,16 +1,8 @@
 {
   "weekly_target": 28,
-  "completed_hours": 26.55,
+  "completed_hours": 1.0,
   "holidays": [],
-  "week_start_date": "2026-04-06",
+  "week_start_date": "2026-04-05",
   "last_daily_notification": null,
-  "notified_classes": [
-    "2026-04-05_Engineering Mathematics II_13:02",
-    "2026-04-05_Engineering Mathematics II_13:03",
-    "2026-04-05_Engineering Mathematics II_13:05",
-    "2026-04-05_Data Structures_13:06",
-    "2026-04-06_Engineering Mathematics II_8:52",
-    "2026-04-06_Engineering Chemistry_10:00",
-    "2026-04-06_Communicative English_10:50"
-  ]
+  "notified_classes": []
 }
